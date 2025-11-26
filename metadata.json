@@ -1,0 +1,5 @@
+{
+  "name": "Running Play",
+  "description": "An offline-first running music system that adapts to your pace using your own local music library. Upload tracks for different tempos and the system crossfades between them based on your speed.",
+  "requestFramePermissions": []
+}
